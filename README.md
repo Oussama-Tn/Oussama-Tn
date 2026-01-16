@@ -87,7 +87,7 @@ class OussamaGhaieb extends Developer
 
 [![Website](https://img.shields.io/badge/Website-oussama.ghaieb.com-FF2D20?style=for-the-badge&logo=google-chrome&logoColor=white)](https://oussama.ghaieb.com)
 [![Blog](https://img.shields.io/badge/Blog-Read%20My%20Posts-4285F4?style=for-the-badge&logo=blogger&logoColor=white)](https://oussama.ghaieb.com/posts)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oussama-ghaieb)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oussamaghaieb)
 
 **💼 Open to freelance projects and full-time opportunities**
 
